@@ -24,13 +24,33 @@ Planet names are pretty straight-forward.
 | The Stranger            | Ο Ξένος                       |
 
 ## Hearthian Names and Translations
-Keep in mind, all Hearthians are named after stones and minerals. Also Hearthians have no gender, therefore please use gender-neutral pronouns when translating.
+Keep in mind, all Hearthians are named after stones and minerals. Also Hearthians have no gender but since most minerals in the Greek geological nomenclature are of the male gender and also it is not possible to use gender-neutral pronouns in the Greek language, we will use the male names for the minerals as Hearthian names.
 
-| Original | Translation |
-|----------|-------------|
-| Slate    | Σχιστόλιθο  |
-|          |             |
-|          |             |
+| Original          | Translation     |
+|-------------------|-----------------|
+| Hearthians        | Ξυλόκαρδοι      |
+| Slate             | Σχιστόλιθος     |
+| Arkose            | Ψαμμίτης        |
+| Chert             | Πυρίτης         |
+| Esker             | Έσκερ           |
+| Hal               | Αλίτης          |
+| Hornfels          | Χόρνφελς        |
+| Feldspar          | Άστριος         |
+| Gabbro            | Γάββρος         |
+| Galena            | Γαληνίτης       |
+| Gneiss            | Γνευσίτης       |
+| Gossan            | Γκόσσαν         |
+| Marl              | Μάρλ            |
+| Mica              | Μαρμαρυγίας     |
+| Moraine           | Λιθώνας         |
+| Porphy            | Πορφύριος       |
+| Riebeck           | Ρίμπεκ          |
+| Rutile            | Ρουτίλιος       |
+| Spinel            | Σπινέλιος       |
+| Tektite           | Τεκτίτης        |
+| Tephra            | Τέφρειος        |
+| Tuff              | Τόφφος          |
+| The   Protagonist | Ο Πρωταγωνιστής |
 
 ## Nomai Names and Translations
 Keep in mind, Nomai are named after plants. Nomai do have genders! However some of them are never referred to with their pronouns so we will use some "poetic license" to get the translations done. (Yes, we will assume their gender)
