@@ -6,7 +6,7 @@ Planet names are pretty straight-forward.
 | Timber Hearth   | Ξυλόκαρδος               |
 | Quantum Moon    | Κβαντικό Φεγγάρι         |
 | Hourglass Twins | Οι Δίδυμοι της Κλεψύδρας |
-| Ember Twin      | Δίδυμος της Χόβολης      |
+| Ember Twin      | Δίδυμος του Κάρβουνου    |
 | Ash Twin        | Δίδυμος της Στάχτης      |
 | Brittle Hollow  | Εύθραυστη Άβυσσος        |
 | Giant's Deep    | Βυθός του Γίγαντα        |
