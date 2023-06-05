@@ -38,20 +38,47 @@ Keep in mind, Nomai are named after plants. Nomai do have genders! However some 
 | Original | Translation  | Gender  |
 |----------|--------------|---------|
 | Nomai    | Νομαίοι      |         |
-| Oeno     | Τζίτζιφος    | UNK / M |
-| Clary    | Σάλβια       | F       |
-| Poke     | Μαυροστάφυλη | F       |
-| Idaea    | Μυρτυλιά     | F       |
 | Annona   | Άννωνας      | M       |
 | Avens    | Γέον         | M       |
-| Cassava  | Κασσάβα      | F       |
-| Spire    | Ιτέα         | UNK / F |
-| Mitis    | Αγαύη        | UNK / F |
-| Filix    |              | F       |
-| Kousa    |              | UNK     |
-| Plume    |              | M       |
-| Thatch   |              | UNK     |
+| Bells    |              | UNK     |
 | Bur      |              | UNK     |
-|          |              |         |
+| Canna    |              | UNK     |
+| Cassava  | Κασσάβα      | M       |
+| Clary    | Σάλβια       | F       |
+| Clem     |              | UNK     |
+| Coleus   |              | M       |
+| Conoy    |              | M       |
+| Cycad    |              | M       |
+| Daz      |              | M       |
+| Din      |              | UNK     |
+| Escall   |              | UNK     |
+| Filix    |              | F       |
+| Foli     |              | UNK     |
+| Hyssop   |              | UNK     |
+| Idaea    | Μυρτυλιά     | F       |
+| Ilex     |              | UNK     |
+| Keek     |              | UNK     |
+| Kousa    |              | UNK     |
+| Laevi    |              | UNK     |
+| Lami     |              | UNK     |
+| Mallow   |              | UNK     |
+| Melorae  |              | F       |
+| Mitis    | Αγαύη        | UNK / F |
+| Neem     |              | M       |
+| Oeno     | Τζίτζιφος    | UNK / M |
+| Phlox    |              | M       |
+| Plume    |              | M       |
+| Poke     | Μαυροστάφυλη | F       |
+| Privet   |              | F       |
+| Pye      |              | F       |
+| Ramie    |              | F       |
+| Rhus     |              | UNK     |
+| Root     |              | M       |
+| Secca    |              | UNK     |
+| Solanum  |              | F       |
+| Spire    | Ιτέα         | UNK / F |
+| Taget    |              | M       |
+| Thatch   |              | UNK     |
+| Yarrow   |              | M       |
 
 *Genders : F=Female , M=Male, UNK=Unknown
