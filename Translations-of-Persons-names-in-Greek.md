@@ -1,11 +1,16 @@
 ## Planet Names and Translations
 Planet names are pretty straight-forward.
 
-| Original      | Translation |
-|---------------|-------------|
-| Timber Hearth | Ξυλόκαρδος  |
-|               |             |
-|               |             |
+| Original        | Translation              |
+|-----------------|--------------------------|
+| Timber Hearth   | Ξυλόκαρδος               |
+| Quantum Moon    | Κβαντικό Φεγγάρι         |
+| Hourglass Twins | Οι Δίδυμοι της Κλεψύδρας |
+| Ember Twin      | Δίδυμος της Χόβολης      |
+| Ash Twin        | Δίδυμος της Στάχτης      |
+| Brittle Hollow  | Εύθραυστη Άβυσσος        |
+| Giant's Deep    | Βυθός του Γίγαντα        |
+| Dark Bramble    | Σκούρος Βάτος            |
 
 ## Hearthian Names and Translations
 Keep in mind, all Hearthians are named after stones and minerals. Also Hearthians have no gender, therefore please use gender-neutral pronouns when translating.
