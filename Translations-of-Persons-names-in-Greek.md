@@ -10,10 +10,10 @@ Keep in mind, all Hearthians are named after stones and minerals. Also Hearthian
 ## Nomai Names and Translations
 Keep in mind, Nomai are named after plants. Nomai do have genders!
 
-| Original | Translation | Gender |
+| Original | Translation | Gender*|
 |----------|-------------|--------|
 | Nomai    | Νομαίοι     |        |
 | Oeno     | Τζίτζιφος   | UNK    |
 |          |             |        |
 
-Genders : F=Female , M=Male, UNK=Unknown
+*Genders : F=Female , M=Male, UNK=Unknown
