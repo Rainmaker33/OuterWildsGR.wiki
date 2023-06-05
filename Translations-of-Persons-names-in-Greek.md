@@ -55,50 +55,50 @@ Keep in mind, all Hearthians are named after stones and minerals. Also Hearthian
 ## Nomai Names and Translations
 Keep in mind, Nomai are named after plants. Nomai do have genders! However some of them are never referred to with their pronouns so we will use some "poetic license" to get the translations done. (Yes, we will assume their gender)
 
-| Original | Translation  | Gender  |
+| Original | Translation  | Gender*  |
 |----------|--------------|---------|
 | Nomai    | Νομαίοι      |         |
 | Annona   | Άννωνας      | M       |
 | Avens    | Γέον         | M       |
-| Bells    |              | UNK     |
-| Bur      |              | UNK     |
-| Canna    |              | UNK     |
+| Bells    | Καμπανούλα   | UNK / F |
+| Bur      | Άρκτιος      | UNK / M |
+| Canna    | Κάννα        | UNK / F |
 | Cassava  | Κασσάβα      | M       |
 | Clary    | Σάλβια       | F       |
-| Clem     |              | UNK     |
-| Coleus   |              | M       |
-| Conoy    |              | M       |
-| Cycad    |              | M       |
-| Daz      |              | M       |
-| Din      |              | UNK     |
-| Escall   |              | UNK     |
-| Filix    |              | F       |
-| Foli     |              | UNK     |
-| Hyssop   |              | UNK     |
+| Clem     | Κλημεντίνη   | UNK / F |
+| Coleus   | Κολεός       | M       |
+| Conoy    | Βιβούρνιος   | M       |
+| Cycad    | Κύκας        | M       |
+| Daz      | Νταζ         | M       |
+| Din      | Κέστρος      | UNK / M |
+| Escall   | Εσκαλόνια    | UNK / F |
+| Filix    | Φτέρη        | F       |
+| Foli     | Φυλλωμένη    | UNK / F |
+| Hyssop   | Ύσσωπος      | UNK / M |
 | Idaea    | Μυρτυλιά     | F       |
-| Ilex     |              | UNK     |
-| Keek     |              | UNK     |
-| Kousa    |              | UNK     |
-| Laevi    |              | UNK     |
-| Lami     |              | UNK     |
-| Mallow   |              | UNK     |
-| Melorae  |              | F       |
+| Ilex     | Ελαιόπρινος  | UNK / M |
+| Keek     | Ρορίππα      | UNK / F |
+| Kousa    | Κούσα        | UNK / F |
+| Laevi    | Κράταιγος    | UNK / M |
+| Lami     | Λάμιος       | UNK / M |
+| Mallow   | Μολόχα       | UNK / F |
+| Melorae  | Ροδοφύκη     | F       |
 | Mitis    | Αγαύη        | UNK / F |
-| Neem     |              | M       |
+| Neem     | Πασχάλειος   | M       |
 | Oeno     | Τζίτζιφος    | UNK / M |
-| Phlox    |              | M       |
-| Plume    |              | M       |
+| Phlox    | Φλοξ         | M       |
+| Plume    | Πολυέλαιος   | M       |
 | Poke     | Μαυροστάφυλη | F       |
-| Privet   |              | F       |
-| Pye      |              | F       |
-| Ramie    |              | F       |
-| Rhus     |              | UNK     |
-| Root     |              | M       |
-| Secca    |              | UNK     |
-| Solanum  |              | F       |
+| Privet   | Λιγούστρη    | F       |
+| Pye      | Γαρδένια     | F       |
+| Ramie    | Ραμί         | F       |
+| Rhus     | Κότινος      | UNK / M |
+| Root     | Ρίζος        | M       |
+| Secca    | Σέκα         | UNK / F |
+| Solanum  | Σολάνια      | F       |
 | Spire    | Ιτέα         | UNK / F |
-| Taget    |              | M       |
-| Thatch   |              | UNK     |
-| Yarrow   |              | M       |
+| Taget    | Ταγέτης      | M       |
+| Thatch   | Αχυρένιος    | UNK / M |
+| Yarrow   | Αχίλλειος    | M       |
 
 *Genders : F=Female , M=Male, UNK=Unknown
