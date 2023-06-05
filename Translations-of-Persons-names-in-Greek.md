@@ -29,28 +29,28 @@ Keep in mind, all Hearthians are named after stones and minerals. Also Hearthian
 | Original          | Translation     |
 |-------------------|-----------------|
 | Hearthians        | Ξυλόκαρδοι      |
-| Slate             | Σχιστόλιθος     |
 | Arkose            | Ψαμμίτης        |
 | Chert             | Πυρίτης         |
 | Esker             | Έσκερ           |
-| Hal               | Αλίτης          |
-| Hornfels          | Χόρνφελς        |
 | Feldspar          | Άστριος         |
 | Gabbro            | Γάββρος         |
 | Galena            | Γαληνίτης       |
 | Gneiss            | Γνευσίτης       |
 | Gossan            | Γκόσσαν         |
+| Hal               | Αλίτης          |
+| Hornfels          | Χόρνφελς        |
 | Marl              | Μάρλ            |
 | Mica              | Μαρμαρυγίας     |
 | Moraine           | Λιθώνας         |
 | Porphy            | Πορφύριος       |
 | Riebeck           | Ρίμπεκ          |
 | Rutile            | Ρουτίλιος       |
+| Slate             | Σχιστόλιθος     |
 | Spinel            | Σπινέλιος       |
 | Tektite           | Τεκτίτης        |
 | Tephra            | Τέφρειος        |
-| Tuff              | Τόφφος          |
 | The   Protagonist | Ο Πρωταγωνιστής |
+| Tuff              | Τόφφος          |
 
 ## Nomai Names and Translations
 Keep in mind, Nomai are named after plants. Nomai do have genders! However some of them are never referred to with their pronouns so we will use some "poetic license" to get the translations done. (Yes, we will assume their gender)
