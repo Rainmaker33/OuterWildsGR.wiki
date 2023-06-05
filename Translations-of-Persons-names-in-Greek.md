@@ -89,7 +89,7 @@ Keep in mind, Nomai are named after plants. Nomai do have genders! However some 
 | Phlox    | Φλοξ         | M       |
 | Plume    | Πολυέλαιος   | M       |
 | Poke     | Μαυροστάφυλη | F       |
-| Privet   | Λιγούστρη    | F       |
+| Privet   | Λίγουστρη    | F       |
 | Pye      | Γαρδένια     | F       |
 | Ramie    | Ραμί         | F       |
 | Rhus     | Κότινος      | UNK / M |
