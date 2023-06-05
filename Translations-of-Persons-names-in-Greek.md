@@ -3,6 +3,6 @@ Keep in mind, all Hearthians are named after stones and minerals. Also Hearthian
 
 | Original | Translation |
 |----------|-------------|
-| Slate    | Σχιστόλιθος |
+| Slate    | Σχιστόλιθο  |
 |          |             |
 |          |             |
