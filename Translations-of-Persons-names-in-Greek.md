@@ -24,7 +24,7 @@ Planet names are pretty straight-forward.
 | The Stranger            | Ο Ξένος                       |
 
 ## Hearthian Names and Translations
-Keep in mind, all Hearthians are named after stones and minerals. Also Hearthians have no gender but since most minerals in the Greek geological nomenclature are of the male gender and also it is not possible to use gender-neutral pronouns in the Greek language, we will use the male names for the minerals as Hearthian names.
+Keep in mind, all Hearthians are named after stones and minerals. Also Hearthians have no gender but because most minerals in the Greek geological nomenclature are of the male gender and also because it is not possible to use gender-neutral pronouns in the Greek language, we will use the male names for the minerals as Hearthian names.
 
 | Original          | Translation     |
 |-------------------|-----------------|
