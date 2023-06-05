@@ -8,14 +8,19 @@ Keep in mind, all Hearthians are named after stones and minerals. Also Hearthian
 |          |             |
 
 ## Nomai Names and Translations
-Keep in mind, Nomai are named after plants. Nomai do have genders!
+Keep in mind, Nomai are named after plants. Nomai do have genders! However some of them are never referred to with their pronouns so we will use some "poetic license" to get the translations done.
 
-| Original | Translation  | Gender* |
-|----------|--------------|--------|
-| Nomai    | Νομαίοι      |        |
-| Oeno     | Τζίτζιφος    | UNK    |
-| Clary    | Σάλβια       | F      |
-| Poke     | Μαυροστάφυλη | F      |
-| Idaea    | Μυρτυλιά     | F      |
+| Original | Translation  | Gender  |
+|----------|--------------|---------|
+| Nomai    | Νομαίοι      |         |
+| Oeno     | Τζίτζιφος    | UNK / M |
+| Clary    | Σάλβια       | F       |
+| Poke     | Μαυροστάφυλη | F       |
+| Idaea    | Μυρτυλιά     | F       |
+| Annona   | Άννωνας      | M       |
+| Avens    | Γέον         | M       |
+| Cassava  | Κασσάβα      | F       |
+| Spire    | Ιτέα         | UNK / F |
+| Mitis    | Αγαύη        | UNK / F |
 
 *Genders : F=Female , M=Male, UNK=Unknown
