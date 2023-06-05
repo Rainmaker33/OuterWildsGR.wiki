@@ -1,27 +1,27 @@
 ## Planet and Celestial Bodies Translations
 Planet names are pretty straight-forward.
 
-| Original                | Translation                   |
-|-------------------------|-------------------------------|
-| Timber Hearth           | Ξυλόκαρδος                    |
-| Quantum Moon            | Κβαντικό Φεγγάρι              |
-| Hourglass Twins         | Δίδυμοι της Κλεψύδρας         |
-| Ember Twin              | Δίδυμος της Χόβολης           |
-| Ash Twin                | Δίδυμος της Στάχτης           |
-| Brittle Hollow          | Εύθραυστη Άβυσσος             |
-| Giant's Deep            | Βυθός του Γίγαντα             |
-| Dark Bramble            | Σκούρος Βάτος                 |
-| Attlerock               | Ξηροφέγγαρο                   |
-| Hollow's Lantern        | Φανός της Αβύσσου             |
-| White Hole              | Λευκή Τρύπα                   |
-| The Interloper          | Ο Απρόσκλητος                 |
-| The Eye of the Universe | Ο Οφθαλμός του Σύμπαντος      |
-| Sun Station             | Σταθμός του Ήλιου             |
-| Orbital Probe Cannon    | Εκτοξευτής Διαστημικών Πομπών |
-| White Hole Station      | Σταθμός της Λευκής Τρύπας     |
-| Hearthian Satellite     | Δορυφόρος των Ξυλόκαρδων      |
-| Deep Space Satellite    | Δορυφόρος Υψηλής Τροχιάς      |
-| The Stranger            | Ο Ξένος                       |
+| Original                  | Translation                     |
+|---------------------------|---------------------------------|
+| Ash   Twin                | Δίδυμος της   Στάχτης           |
+| Attlerock                 | Ξηροφέγγαρο                     |
+| Brittle   Hollow          | Εύθραυστη   Άβυσσος             |
+| Dark   Bramble            | Σκούρος Βάτος                   |
+| Deep   Space Satellite    | Δορυφόρος   Υψηλής Τροχιάς      |
+| Ember   Twin              | Δίδυμος της   Χόβολης           |
+| Giant's   Deep            | Βυθός του   Γίγαντα             |
+| Hearthian   Satellite     | Δορυφόρος των   Ξυλόκαρδων      |
+| Hollow's   Lantern        | Φανός της   Αβύσσου             |
+| Hourglass   Twins         | Δίδυμοι της   Κλεψύδρας         |
+| Orbital   Probe Cannon    | Εκτοξευτής   Διαστημικών Πομπών |
+| Quantum   Moon            | Κβαντικό   Φεγγάρι              |
+| Sun   Station             | Σταθμός του   Ήλιου             |
+| The   Eye of the Universe | Ο Οφθαλμός   του Σύμπαντος      |
+| The   Interloper          | Ο Απρόσκλητος                   |
+| The   Stranger            | Ο Ξένος                         |
+| Timber   Hearth           | Ξυλόκαρδος                      |
+| White   Hole              | Λευκή Τρύπα                     |
+| White   Hole Station      | Σταθμός της   Λευκής Τρύπας     |
 
 ## Hearthian Names and Translations
 Keep in mind, all Hearthians are named after stones and minerals. Also Hearthians have no gender but because most minerals in the Greek geological nomenclature are of the male gender and also because it is not possible to use gender-neutral pronouns in the Greek language, we will use the male names for the minerals as Hearthian names.
