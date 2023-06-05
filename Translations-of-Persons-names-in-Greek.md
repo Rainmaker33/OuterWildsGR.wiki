@@ -6,3 +6,12 @@ Keep in mind, all Hearthians are named after stones and minerals. Also Hearthian
 | Slate    | Σχιστόλιθο  |
 |          |             |
 |          |             |
+
+## Nomai Names and Translations
+Keep in mind, Nomai are named after plants. Nomai do have genders!
+
+| Original | Translation | Gender |
+|----------|-------------|--------|
+| Nomai    | Νομαίοι     |        |
+| Oeno     | Οένος       |        |
+|          |             |        |
