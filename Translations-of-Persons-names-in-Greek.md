@@ -47,5 +47,11 @@ Keep in mind, Nomai are named after plants. Nomai do have genders! However some 
 | Cassava  | Κασσάβα      | F       |
 | Spire    | Ιτέα         | UNK / F |
 | Mitis    | Αγαύη        | UNK / F |
+| Filix    |              | F       |
+| Kousa    |              | UNK     |
+| Plume    |              | M       |
+| Thatch   |              | UNK     |
+| Bur      |              | UNK     |
+|          |              |         |
 
 *Genders : F=Female , M=Male, UNK=Unknown
