@@ -13,5 +13,7 @@ Keep in mind, Nomai are named after plants. Nomai do have genders!
 | Original | Translation | Gender |
 |----------|-------------|--------|
 | Nomai    | Νομαίοι     |        |
-| Oeno     | Τζίτζιφος   |        |
+| Oeno     | Τζίτζιφος   | UNK    |
 |          |             |        |
+
+Genders : F=Female , M=Male, UNK=Unknown
