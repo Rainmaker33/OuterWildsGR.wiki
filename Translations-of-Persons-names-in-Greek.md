@@ -8,7 +8,7 @@ Keep in mind, all Hearthians are named after stones and minerals. Also Hearthian
 |          |             |
 
 ## Nomai Names and Translations
-Keep in mind, Nomai are named after plants. Nomai do have genders! However some of them are never referred to with their pronouns so we will use some "poetic license" to get the translations done.
+Keep in mind, Nomai are named after plants. Nomai do have genders! However some of them are never referred to with their pronouns so we will use some "poetic license" to get the translations done. (Yes, we will assume their gender)
 
 | Original | Translation  | Gender  |
 |----------|--------------|---------|
