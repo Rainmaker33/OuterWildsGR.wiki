@@ -1,3 +1,12 @@
+## Planet Names and Translations
+Planet names are pretty straight-forward.
+
+| Original      | Translation |
+|---------------|-------------|
+| Timber Hearth | Ξυλόκαρδος  |
+|               |             |
+|               |             |
+
 ## Hearthian Names and Translations
 Keep in mind, all Hearthians are named after stones and minerals. Also Hearthians have no gender, therefore please use gender-neutral pronouns when translating.
 
